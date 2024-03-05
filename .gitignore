@@ -1,5 +1,4 @@
 # VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -73,7 +72,6 @@ cover/
 docs/_build/
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -93,3 +91,4 @@ cython_debug/
 **/net7.0/
 **/bin/
 **/.vs/
+config.bat
